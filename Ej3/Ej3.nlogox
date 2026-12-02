@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <model version="NetLogo 7.0.4" snapToGrid="true">
   <code><![CDATA[;; Propagación de incendio forestal (percolación) - solo patches, sin turtles
-;; Pegar en la pestaña "Code" de NetLogo.
-;; IMPORTANTE: en Settings poner min/max-pxcor = -50 / 50, min/max-pycor = -50 / 50
-;; y DESACTIVAR el wrapping horizontal y vertical (si no, el fuego da la vuelta).
-;;
+
 ;; Estados: verde = árbol sano, rojo = en llamas, negro = quemado (ceniza)
 
 to setup
@@ -40,7 +37,7 @@ end]]></code>
     <view x="300" wrappingAllowedX="false" y="10" frameRate="30.0" minPycor="-50" height="505" showTickCounter="true" patchSize="5.0" fontSize="10" wrappingAllowedY="false" width="505" tickCounterLabel="ticks" maxPycor="50" updateMode="0" maxPxcor="50" minPxcor="-50"></view>
     <button x="10" y="10" height="40" disableUntilTicks="false" forever="false" kind="Observer" width="60" display="setup">setup</button>
     <button x="80" y="10" height="40" disableUntilTicks="false" forever="true" kind="Observer" width="55" display="go">go</button>
-    <slider x="10" step="1" y="65" max="100" width="250" display="probabilidad_propagacion" height="50" min="0" direction="Horizontal" default="55" variable="probabilidad_propagacion" units="%"></slider>
+    <slider x="10" step="1" y="65" max="100" width="250" display="probabilidad_propagacion" height="50" min="0" direction="Horizontal" default="55.0" variable="probabilidad_propagacion" units="%"></slider>
     <monitor x="10" precision="1" y="125" height="60" fontSize="11" width="110" display="% quemado">100 * count patches with [pcolor = black] / count patches</monitor>
     <monitor x="130" precision="0" y="125" height="60" fontSize="11" width="110" display="patches quemados">count patches with [pcolor = black]</monitor>
     <plot x="10" autoPlotX="true" yMax="10.0" autoPlotY="true" y="195" xMin="0.0" height="220" legend="true" xMax="10.0" yMin="0.0" width="280" display="Patches quemados">

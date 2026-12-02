@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <model version="NetLogo 7.0.4" snapToGrid="true">
   <code><![CDATA[;; Modelo de Schelling - Segregación espacial
-;; Pegar este código en la pestaña "Code" de NetLogo.
-;; Widgets necesarios en la pestaña "Interface": botones setup y go (forever),
-;; slider umbral_similitud (0 a 100), monitores y un plot (ver instrucciones).
 
 globals [
   porcentaje_felices          ;; % de agentes felices (similitud >= umbral)

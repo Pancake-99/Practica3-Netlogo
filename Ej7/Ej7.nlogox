@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <model version="NetLogo 7.0.4" snapToGrid="true">
   <code><![CDATA[;; Flocking (Boids) - separación, alineación y cohesión
-;; Pegar en la pestaña "Code" de NetLogo.
-;; IMPORTANTE: en Settings poner min/max-pxcor = -25 / 25, min/max-pycor = -25 / 25
-;; y dejar ACTIVADO el wrapping horizontal y vertical.
 
 globals [
   radio_vision          ;; 5
@@ -998,10 +995,10 @@ Bandadas (boids) con separación, alineación y cohesión. La polarización mide
       </metrics>
       <constants>
         <enumeratedValueSet variable="peso_alineacion">
-          <value value="0.0"></value>
+          <value value="0"></value>
           <value value="0.3"></value>
           <value value="0.6"></value>
-          <value value="1.0"></value>
+          <value value="1"></value>
           <value value="1.5"></value>
           <value value="2.5"></value>
         </enumeratedValueSet>
@@ -1009,7 +1006,7 @@ Bandadas (boids) con separación, alineación y cohesión. La polarización mide
           <value value="1.5"></value>
         </enumeratedValueSet>
         <enumeratedValueSet variable="peso_cohesion">
-          <value value="1.0"></value>
+          <value value="1"></value>
         </enumeratedValueSet>
       </constants>
     </experiment>

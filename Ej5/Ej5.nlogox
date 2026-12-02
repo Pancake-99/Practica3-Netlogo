@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <model version="NetLogo 7.0.4" snapToGrid="true">
   <code><![CDATA[;; Difusión de una innovación tecnológica (protocolo ODD)
-;; Pegar en la pestaña "Code" de NetLogo.
-;; Mundo por defecto de NetLogo (-16 a 16 en x e y, wrapping activado).
 
 turtles-own [
   adoptado?     ;; true = ya adoptó la tecnología
